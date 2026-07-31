@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="frameGlow">
+      <stop offset="0" stop-color="#dfe8f7" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#08101d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" rx="22" fill="#070d1a"/>
+  <g transform="translate(34 78)">
+    <g>
+      <rect width="126" height="190" rx="14" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+      <ellipse cx="63" cy="100" rx="53" ry="62" fill="url(#frameGlow)"/>
+      <ellipse cx="43" cy="103" rx="19" ry="35" fill="#101827"/>
+      <ellipse cx="83" cy="103" rx="19" ry="35" fill="#101827"/>
+      <circle cx="63" cy="132" r="8" fill="#e5edf8" fill-opacity=".45"/>
+      <text x="63" y="220" text-anchor="middle" fill="#8ea7ff" font-family="Arial" font-size="14">FRAME 01</text>
+    </g>
+    <g transform="translate(146)">
+      <rect width="126" height="190" rx="14" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+      <ellipse cx="63" cy="100" rx="53" ry="62" fill="url(#frameGlow)"/>
+      <ellipse cx="43" cy="103" rx="19" ry="35" fill="#101827"/>
+      <ellipse cx="83" cy="103" rx="19" ry="35" fill="#101827"/>
+      <circle cx="63" cy="129" r="10" fill="#e5edf8" fill-opacity=".52"/>
+      <text x="63" y="220" text-anchor="middle" fill="#8ea7ff" font-family="Arial" font-size="14">FRAME 10</text>
+    </g>
+    <g transform="translate(292)">
+      <rect width="126" height="190" rx="14" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+      <ellipse cx="63" cy="100" rx="53" ry="62" fill="url(#frameGlow)"/>
+      <ellipse cx="43" cy="103" rx="19" ry="35" fill="#101827"/>
+      <ellipse cx="83" cy="103" rx="19" ry="35" fill="#101827"/>
+      <circle cx="63" cy="125" r="13" fill="#e5edf8" fill-opacity=".6"/>
+      <text x="63" y="220" text-anchor="middle" fill="#67e8d2" font-family="Arial" font-size="14">FRAME 26</text>
+    </g>
+    <g transform="translate(438)">
+      <rect width="126" height="190" rx="14" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+      <ellipse cx="63" cy="100" rx="53" ry="62" fill="url(#frameGlow)"/>
+      <ellipse cx="43" cy="103" rx="19" ry="35" fill="#101827"/>
+      <ellipse cx="83" cy="103" rx="19" ry="35" fill="#101827"/>
+      <circle cx="63" cy="121" r="15" fill="#e5edf8" fill-opacity=".68"/>
+      <text x="63" y="220" text-anchor="middle" fill="#67e8d2" font-family="Arial" font-size="14">FRAME 50</text>
+    </g>
+  </g>
+  <path d="M58 42C165 18 260 55 352 34c96-22 156 14 230-7" fill="none" stroke="#67e8d2" stroke-opacity=".55" stroke-width="2" stroke-dasharray="7 8"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430">
+  <defs>
+    <radialGradient id="xrayGlow" cx="50%" cy="48%" r="57%">
+      <stop offset="0" stop-color="#d9e7fa" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#08101d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="430" rx="22" fill="#070d1a"/>
+  <g transform="translate(88 28)">
+    <ellipse cx="242" cy="190" rx="205" ry="178" fill="url(#xrayGlow)"/>
+    <path d="M242 32C171 54 118 105 102 181 86 259 116 333 194 374" fill="none" stroke="#dce8f8" stroke-opacity=".5" stroke-width="6"/>
+    <path d="M242 32C313 54 366 105 382 181 398 259 368 333 290 374" fill="none" stroke="#dce8f8" stroke-opacity=".5" stroke-width="6"/>
+    <path d="M242 37v337" stroke="#dce8f8" stroke-opacity=".34" stroke-width="8"/>
+    <ellipse cx="178" cy="211" rx="66" ry="134" fill="#111827" fill-opacity=".74" stroke="#dce8f8" stroke-opacity=".24"/>
+    <ellipse cx="306" cy="211" rx="66" ry="134" fill="#111827" fill-opacity=".74" stroke="#dce8f8" stroke-opacity=".24"/>
+    <g fill="none" stroke="#b9cef0" stroke-opacity=".32" stroke-width="3">
+      <path d="M208 88C150 99 120 123 103 155"/>
+      <path d="M276 88C334 99 364 123 381 155"/>
+      <path d="M201 126C144 140 119 171 106 203"/>
+      <path d="M283 126C340 140 365 171 378 203"/>
+      <path d="M199 169C148 186 130 215 123 247"/>
+      <path d="M285 169C336 186 354 215 361 247"/>
+    </g>
+    <circle cx="305" cy="186" r="25" fill="none" stroke="#67e8d2" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M326 170L420 102" stroke="#67e8d2" stroke-width="2"/>
+  </g>
+  <g transform="translate(542 104)" font-family="Arial">
+    <rect width="214" height="188" rx="18" fill="#0d1526" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="22" y="33" fill="#67e8d2" font-size="13">MODEL ENSEMBLE</text>
+    <text x="22" y="72" fill="#f7f8fc" font-size="20" font-weight="700">DenseNet</text>
+    <text x="22" y="103" fill="#f7f8fc" font-size="20" font-weight="700">ResNet</text>
+    <text x="22" y="134" fill="#f7f8fc" font-size="20" font-weight="700">Vision Transformer</text>
+    <text x="22" y="165" fill="#f7f8fc" font-size="20" font-weight="700">EfficientNet</text>
+  </g>
+</svg>

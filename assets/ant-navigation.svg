@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+  <rect width="720" height="420" rx="22" fill="#070d1a"/>
+  <circle cx="360" cy="220" r="142" fill="#0b1323" stroke="#ffffff" stroke-opacity=".2" stroke-width="2"/>
+  <circle cx="360" cy="220" r="82" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-dasharray="7 9"/>
+  <path d="M322 206c12-42-38-41-54-14-19 33 17 49 39 55 34 10 40 54 11 76-25 20-69 0-66-34 3-32 38-50 65-42 48 14 47-51 76-69 30-18 81 6 75 44-6 40-58 44-73 11-17-37 10-79 51-86 39-7 67 24 77 57"
+        fill="none" stroke="#67e8d2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M358 186c-33-11-68 23-58 55 9 27 44 30 65 15 25-18 61-12 76 14 18 32-10 67-44 65-38-2-54-39-38-68 17-30 2-66-31-78-32-12-65 11-68 44"
+        fill="none" stroke="#8ea7ff" stroke-opacity=".78" stroke-width="2"/>
+  <path d="M394 225c14 21 42 28 63 15 30-20 19-66-15-76-34-10-69 14-75 48-7 38 22 66 56 74 25 6 43 28 38 54"
+        fill="none" stroke="#ffd98a" stroke-opacity=".78" stroke-width="2"/>
+  <g fill="#67e8d2">
+    <circle cx="322" cy="206" r="5"/><circle cx="523" cy="204" r="5"/>
+  </g>
+  <g font-family="Arial" font-size="13">
+    <text x="34" y="45" fill="#aeb8d1">MULTI-AGENT TRAJECTORIES</text>
+    <text x="535" y="384" fill="#67e8d2">DISPLACEMENT · TURNING</text>
+  </g>
+</svg>

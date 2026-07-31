@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630">
+      <stop stop-color="#070B16"/>
+      <stop offset="1" stop-color="#111B32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="90" y1="0" x2="780" y2="0">
+      <stop stop-color="#8EA7FF"/>
+      <stop offset=".55" stop-color="#67E8D2"/>
+      <stop offset="1" stop-color="#C69CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="108" cy="92" r="6" fill="#67E8D2"/>
+  <text x="132" y="102" fill="#AEB8D1" font-family="Arial, sans-serif" font-size="22">CALTECH COMPUTER SCIENCE · STANFORD RESEARCH</text>
+  <text x="90" y="260" fill="#F7F8FC" font-family="Arial, sans-serif" font-size="92" font-weight="700">Efe Sakarya</text>
+  <text x="90" y="355" fill="url(#accent)" font-family="Arial, sans-serif" font-size="56" font-weight="700">Machine learning for scientific discovery.</text>
+  <text x="90" y="455" fill="#AEB8D1" font-family="Arial, sans-serif" font-size="28">Medical imaging · Scientific computing · Computer vision</text>
+  <g transform="translate(930 315)">
+    <circle r="188" fill="none" stroke="#8EA7FF" stroke-opacity=".28" stroke-width="2"/>
+    <circle r="135" fill="none" stroke="#67E8D2" stroke-opacity=".36" stroke-width="2" stroke-dasharray="9 12"/>
+    <circle r="84" fill="#101A31" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text y="-8" text-anchor="middle" fill="#F7F8FC" font-family="Arial, sans-serif" font-size="36" font-weight="700">ML × MRI</text>
+    <text y="30" text-anchor="middle" fill="#AEB8D1" font-family="Arial, sans-serif" font-size="17">INR · CUDA · k-space</text>
+  </g>
+</svg>

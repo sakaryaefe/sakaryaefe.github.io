@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" rx="22" fill="#070d1a"/>
+  <g font-family="Arial, sans-serif">
+    <text x="34" y="42" fill="#aeb8d1" font-size="16">EXPERIMENT MATRIX</text>
+    <g transform="translate(34 72)">
+      <rect width="572" height="232" rx="16" fill="#0d1526" stroke="#ffffff" stroke-opacity=".12"/>
+      <path d="M0 48h572M0 94h572M0 140h572M0 186h572M135 0v232M276 0v232M417 0v232" stroke="#ffffff" stroke-opacity=".1"/>
+      <g fill="#74809b" font-size="12">
+        <text x="18" y="30">TEMPORAL</text>
+        <text x="153" y="30">REGULARIZATION</text>
+        <text x="294" y="30">SPATIAL</text>
+        <text x="435" y="30">ACQUISITION</text>
+      </g>
+      <g fill="#e8edf6" font-size="13">
+        <text x="18" y="76">Time Cat</text><text x="153" y="76">KL + TV</text><text x="294" y="76">BBOX OFF</text><text x="435" y="76">15 coils</text>
+        <text x="18" y="122">Fourier Cat</text><text x="153" y="122">VICReg</text><text x="294" y="122">BBOX ON</text><text x="435" y="122">SF = 1</text>
+        <text x="18" y="168">Fourier FiLM</text><text x="153" y="168">Frequency</text><text x="294" y="168">Masking</text><text x="435" y="168">Slices</text>
+        <text x="18" y="214">Learned latent</text><text x="153" y="214">TV / KL OFF</text><text x="294" y="214">Support</text><text x="435" y="214">Epochs</text>
+      </g>
+      <circle cx="124" cy="72" r="4" fill="#67e8d2"/>
+      <circle cx="264" cy="72" r="4" fill="#67e8d2"/>
+      <circle cx="405" cy="72" r="4" fill="#67e8d2"/>
+      <circle cx="560" cy="72" r="4" fill="#67e8d2"/>
+    </g>
+  </g>
+</svg>

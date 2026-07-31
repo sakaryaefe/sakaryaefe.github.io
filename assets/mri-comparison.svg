@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#e7edf7" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#71809c" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#070d1a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" seed="8"/>
+      <feColorMatrix values="1 0 0 0 0
+                             0 1 0 0 0
+                             0 0 1 0 0
+                             0 0 0 .18 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="#070d1a"/>
+  <g opacity=".35" stroke="#ffffff" stroke-opacity=".08">
+    <path d="M0 65h800M0 130h800M0 195h800M0 260h800M0 325h800M0 390h800M0 455h800"/>
+    <path d="M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520M640 0v520M720 0v520"/>
+  </g>
+  <text x="32" y="38" fill="#aeb8d1" font-family="Arial, sans-serif" font-size="17">KL / TV OFF</text>
+  <text x="768" y="38" text-anchor="end" fill="#67e8d2" font-family="Arial, sans-serif" font-size="17">KL / TV ON</text>
+
+  <g transform="translate(30 62)">
+    <rect width="350" height="410" rx="18" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+    <ellipse cx="175" cy="220" rx="148" ry="133" fill="url(#g1)" filter="url(#blur)"/>
+    <path d="M52 228C40 125 108 78 176 95c76-20 142 28 124 139 18 103-62 145-125 127-69 23-139-26-123-133Z"
+          fill="#8a94a7" fill-opacity=".42" stroke="#dfe8f5" stroke-opacity=".32" stroke-width="3"/>
+    <ellipse cx="120" cy="230" rx="57" ry="78" fill="#111827" stroke="#cbd6e6" stroke-opacity=".2"/>
+    <ellipse cx="230" cy="230" rx="57" ry="78" fill="#111827" stroke="#cbd6e6" stroke-opacity=".2"/>
+    <ellipse cx="120" cy="230" rx="28" ry="46" fill="#050a12"/>
+    <ellipse cx="230" cy="230" rx="28" ry="46" fill="#050a12"/>
+    <circle cx="175" cy="274" r="18" fill="#e3ebf5" fill-opacity=".45"/>
+    <ellipse cx="175" cy="226" rx="150" ry="134" fill="none" stroke="#e7eef8" stroke-opacity=".24" stroke-width="12" filter="url(#blur)"/>
+  </g>
+
+  <g transform="translate(420 62)">
+    <rect width="350" height="410" rx="18" fill="#030812" stroke="#ffffff" stroke-opacity=".12"/>
+    <ellipse cx="175" cy="220" rx="148" ry="133" fill="url(#g1)"/>
+    <path d="M52 228C40 125 108 78 176 95c76-20 142 28 124 139 18 103-62 145-125 127-69 23-139-26-123-133Z"
+          fill="#8a94a7" fill-opacity=".43" stroke="#eef4fb" stroke-opacity=".52" stroke-width="2"/>
+    <ellipse cx="120" cy="230" rx="57" ry="78" fill="#111827" stroke="#d8e3f1" stroke-opacity=".3"/>
+    <ellipse cx="230" cy="230" rx="57" ry="78" fill="#111827" stroke="#d8e3f1" stroke-opacity=".3"/>
+    <ellipse cx="120" cy="230" rx="28" ry="46" fill="#050a12"/>
+    <ellipse cx="230" cy="230" rx="28" ry="46" fill="#050a12"/>
+    <circle cx="175" cy="274" r="18" fill="#e9f0f8" fill-opacity=".58"/>
+    <g fill="#f4f7fb" fill-opacity=".32">
+      <circle cx="104" cy="200" r="4"/><circle cx="146" cy="253" r="3"/><circle cx="202" cy="194" r="4"/>
+      <circle cx="249" cy="245" r="3"/><circle cx="184" cy="303" r="3"/><circle cx="83" cy="274" r="2"/>
+    </g>
+    <rect width="350" height="410" rx="18" filter="url(#noise)" opacity=".36"/>
+  </g>
+
+  <line x1="400" y1="60" x2="400" y2="472" stroke="#67e8d2" stroke-width="2"/>
+  <circle cx="400" cy="266" r="20" fill="#67e8d2"/>
+  <path d="M391 266h18M395 260l-6 6 6 6M405 260l6 6-6 6" fill="none" stroke="#07101d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

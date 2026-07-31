@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+  <defs>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67e8d2" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#183b4b" stop-opacity=".18"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" rx="22" fill="#070d1a"/>
+  <path d="M60 326H660" stroke="#ffffff" stroke-opacity=".12"/>
+  <g transform="translate(95 78)">
+    <g>
+      <path d="M0 0h94v240c0 22-18 40-40 40H40c-22 0-40-18-40-40Z" fill="#0d1526" stroke="#dfe8f5" stroke-opacity=".42" stroke-width="3"/>
+      <path d="M5 98h84v137c0 21-17 38-38 38H43c-21 0-38-17-38-38Z" fill="url(#liquid)"/>
+      <ellipse cx="47" cy="98" rx="42" ry="9" fill="#67e8d2" fill-opacity=".38"/>
+    </g>
+    <g transform="translate(126 -26)">
+      <path d="M0 0h94v266c0 22-18 40-40 40H40c-22 0-40-18-40-40Z" fill="#0d1526" stroke="#dfe8f5" stroke-opacity=".42" stroke-width="3"/>
+      <path d="M5 112h84v149c0 21-17 38-38 38H43c-21 0-38-17-38-38Z" fill="url(#liquid)"/>
+      <ellipse cx="47" cy="112" rx="42" ry="9" fill="#67e8d2" fill-opacity=".38"/>
+    </g>
+    <g transform="translate(252 18)">
+      <path d="M0 0h94v222c0 22-18 40-40 40H40c-22 0-40-18-40-40Z" fill="#0d1526" stroke="#dfe8f5" stroke-opacity=".42" stroke-width="3"/>
+      <path d="M5 86h84v131c0 21-17 38-38 38H43c-21 0-38-17-38-38Z" fill="url(#liquid)"/>
+      <ellipse cx="47" cy="86" rx="42" ry="9" fill="#67e8d2" fill-opacity=".38"/>
+    </g>
+    <g transform="translate(378 45)">
+      <path d="M0 0h94v195c0 22-18 40-40 40H40c-22 0-40-18-40-40Z" fill="#0d1526" stroke="#dfe8f5" stroke-opacity=".42" stroke-width="3"/>
+      <path d="M5 75h84v115c0 21-17 38-38 38H43c-21 0-38-17-38-38Z" fill="url(#liquid)"/>
+      <ellipse cx="47" cy="75" rx="42" ry="9" fill="#67e8d2" fill-opacity=".38"/>
+    </g>
+  </g>
+  <g fill="#67e8d2" fill-opacity=".55">
+    <circle cx="126" cy="274" r="7"/><circle cx="168" cy="238" r="5"/><circle cx="262" cy="250" r="8"/>
+    <circle cx="340" cy="212" r="5"/><circle cx="425" cy="250" r="7"/><circle cx="555" cy="253" r="6"/>
+  </g>
+  <path d="M78 65C196 36 286 70 385 45c109-27 177 9 260-5" fill="none" stroke="#8ea7ff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="7 8"/>
+  <g font-family="Arial" font-size="13">
+    <text x="36" y="49" fill="#aeb8d1">SELECTIVE PRESSURE</text>
+    <text x="560" y="390" fill="#67e8d2">TOC + HOBO</text>
+  </g>
+</svg>
